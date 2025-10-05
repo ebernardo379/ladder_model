@@ -1,37 +1,96 @@
 body {
-	background-color: #FAEBD7;
+	background-color: #bdbdbd;
 }
 
 header {
 	padding-top: 50px;
 	margin: auto;
-	width: 50%;
+	width: 85%;
 }
 
 header h1 {
 	text-align: center;
 }
 
-nav {
-	border-bottom-style: solid;
-	margin: auto;
-	width: 85%;
-}
-
-nav ul {
-	background-color: #D3D3D3;
+ul.navbar {
+	padding-left: 0px;
 	list-style: none;
+	border-bottom: 4px solid #f03801;
+	border-radius: 5px;
+	background-color: #ffffff;
 }
 
-nav li {
-	float: left;
-	width: 12em;
+.navbar li {
+	display: inline;
+}
+
+.navbar a {
+	color: #121212;
+	display: inline-block;
+	padding: 16px 20px 16px 20px;
+	text-decoration: none;
+	text-align: center;
+	border-radius: 5px;
+}
+
+.navbar a:hover {
+	background-color: #ffd000;
 }
 
 .leaderboard table {
 	border-collapse: collapse;
 }
 
+.about_content {
+	margin: auto;
+	margin-top: 44px;
+	width: 94%;
+	padding: 10px 20px 10px 20px;
+	border: 4px solid #ffd000;
+	border-radius: 8px;
+	background-color: #faebd7;
+}
+
 footer {
 
 }
+
+/*
+nav {
+	border-bottom-style: solid;
+	margin: auto;
+	width: 85%;
+	background-color: #000000;
+}
+*/
+
+/*
+.navbar {
+	margin: auto;
+	width: 85%;
+	padding: 20px;
+	list-style: none;
+	border-bottom: 4px solid #121212;
+	background-color #ffd00;
+}
+
+.navbar li {
+	float: left;
+	width: 12em;
+	background-color: #ffd000;
+}
+
+.navbar a {
+	color #000000;
+	font-size 11px;
+	text-align: center;
+	text-decoration: none;
+	border-bottom: 4px solid #121212;
+	padding: 14px 16px;
+	display: block;
+	background-color: #ffd000;
+}
+
+ul li a:hover {
+	background-color: #111111
+}*/
