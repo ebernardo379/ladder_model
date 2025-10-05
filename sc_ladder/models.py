@@ -16,8 +16,6 @@ class scUserManager(BaseUserManager):
         
         user.set_password(password)
         user.save(using=self._db)
-        #user_data = scUserData(user_id=user, bio="")
-        #user_data.save(using="scUserData")
         return user
 
     def create_superuser(self, email, username, password):
@@ -56,17 +54,23 @@ class scUserData(models.Model):
     user_id = models.ForeignKey(scUser, on_delete=models.DO_NOTHING)
     #profile_pic = models.
     bio = models.CharField(max_length=444)
-
-    terran_w = models.IntegerField(default=0)
-    terran_l = models.IntegerField(default=0)
-    protoss_w = models.IntegerField(default=0)
-    protoss_l = models.IntegerField(default=0)
-    zerg_w = models.IntegerField(default=0)
-    zerg_l = models.IntegerField(default=0)
-    elo = models.IntegerField(default=1000)
+    
+    wins = models.IntegerField(default=0)
+    losses = models.IntegerField(default=0)
+    avg_elo = models.IntegerField(default=1000)
 
     def __str__(self):
         return self.user_id.username
+
+class scUserRaceData(models.Model):
+    user_id = models.ForeignKey(scUserData, on_delete=models.DO_NOTHING)
+    race = models.CharField(max_length=10)
+    wins = models.IntegerField(default=0)
+    losses = models.IntegerField(default=0)
+    elo = models.IntegerField(default=1000)
+
+    def __str__(self):
+        return self.user_id.user_id.username + "_" + self.race
 
 class Matches(models.Model):
     player1_id = models.ForeignKey(scUserData, on_delete=models.DO_NOTHING, related_name='player1')

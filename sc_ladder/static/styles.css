@@ -1,0 +1,37 @@
+body {
+	background-color: #FAEBD7;
+}
+
+header {
+	padding-top: 50px;
+	margin: auto;
+	width: 50%;
+}
+
+header h1 {
+	text-align: center;
+}
+
+nav {
+	border-bottom-style: solid;
+	margin: auto;
+	width: 85%;
+}
+
+nav ul {
+	background-color: #D3D3D3;
+	list-style: none;
+}
+
+nav li {
+	float: left;
+	width: 12em;
+}
+
+.leaderboard table {
+	border-collapse: collapse;
+}
+
+footer {
+
+}

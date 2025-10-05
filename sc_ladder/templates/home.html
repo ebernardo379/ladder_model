@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Home page w/ user logged in-->
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>4444 StarCraft Ladder System</title>
+		{% load static %}
+		<link href="{% static 'styles.css' %}" rel="stylesheet">
+	</head>
+	<body>
+		<header>
+			<h1>Quattro StarCraft League Ladder</h1>
+		</header>
+		<!-- Learn about header tag -->
+		<div class="leaderboard">
+		{% if leaderboard_list %}
+			<table>
+				<thead>
+					<tr>
+						<th>Rank</th>
+						<th>Race</th>
+						<th>User</th>
+						<th>Wins</th>
+						<th>Losses</th>
+					</tr>
+				</thead>
+				<tbody>
+				{% for player in leaderboard_list %}
+					<tr>
+						<td>{{ forloop.counter }}</td>
+						<td>{{ player.race }}</td>
+						<td>{{ player.user_id.user_id.username }}</td>
+						<td>{{ player.wins }}</td>
+						<td>{{ player.losses }}</td>
+					</tr>
+				{% endfor %}
+				</tbody>
+			</table>
+		{% else %}
+			<h3>No player data found! kfgGasp</h3>
+		{% endif %}
+		<footer>
+			
+		</footer>
+		</div>
+	</body>
+</html>
